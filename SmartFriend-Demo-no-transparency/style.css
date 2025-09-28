@@ -1,0 +1,45 @@
+/* 全局样式 */
+body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; background-color: #f4f5f7; display: flex; justify-content: center; align-items: center; min-height: 100vh; margin: 0; color: #333; font-size: 16.5px; }
+.container { background-color: white; padding: 40px 50px; border-radius: 12px; box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1); border: 1px solid #e0e0e0; width: 100%; max-width: 1100px; text-align: center; box-sizing: border-box; position: relative; }
+.logo img { max-width: 160px; margin-bottom: 25px; opacity: 0.7; }
+h1 { font-size: 2.2em; color: #172b4d; display: flex; align-items: center; justify-content: center; gap: 15px; }
+.emoji { width: 45px; height: 45px; }
+/* 欢迎页面样式 */
+.welcome-page .intro-text { text-align: left; margin: 30px auto; max-width: 550px; line-height: 1.8; font-size: 1.2em; }
+.features li { margin-bottom: 12px; }
+.checkmark { color: #4CAF50; font-weight: bold; margin-right: 10px; }
+.more-info { margin-top: 30px; color: #555; }
+.action-button { display: inline-block; padding: 14px 35px; background-color: #fff; color: #333; text-decoration: none; border-radius: 5px; font-size: 1.2em; font-weight: bold; border: 2px solid #ccc; cursor: pointer; transition: all 0.3s ease; margin-top: 10px; }
+.action-button:hover { background-color: #f0f0f0; border-color: #bbb; }
+/* 聊天页面样式 */
+.chat-page { padding-bottom: 100px; }
+.main-content { display: flex; justify-content: center; /* 居中聊天区域 */ align-items: flex-start; }
+
+/* UPDATED: 聊天区域占满全部宽度 */
+.chat-area { 
+    width: 100%; 
+    min-height: 450px; /* 稍微增加高度 */
+    max-width: 800px; /* 增加一个最大宽度，防止在大屏幕上过宽 */
+}
+
+.message { padding: 18px 22px; border-radius: 12px; margin-bottom: 18px; max-width: 95%; text-align: left; line-height: 1.7; font-size: 1.1em; opacity: 0; transform: translateY(20px); transition: opacity 0.4s ease-out, transform 0.4s ease-out; }
+.message.visible { opacity: 1; transform: translateY(0); }
+.user-message { background-color: #e6f7ff; border: 1px solid #91d5ff; }
+.ai-message { background-color: #fffbe6; border: 1px solid #ffe58f; }
+.message strong { display: block; margin-bottom: 8px; color: #555; font-size: 1.05em; }
+/* 动画样式 */
+.typing-indicator { height: 40px; display: flex; align-items: center; }
+.typing-indicator span { height: 8px; width: 8px; background-color: #999; border-radius: 50%; display: inline-block; margin: 0 2px; animation: bounce 1.4s infinite ease-in-out both; }
+.typing-indicator span:nth-child(1) { animation-delay: -0.32s; }
+.typing-indicator span:nth-child(2) { animation-delay: -0.16s; }
+@keyframes bounce { 0%, 80%, 100% { transform: scale(0); } 40% { transform: scale(1.0); } }
+.typing-cursor { display: inline-block; width: 2px; height: 1.2em; background-color: #333; animation: blink-caret 0.75s step-end infinite; vertical-align: bottom; }
+@keyframes blink-caret { from, to { background-color: transparent; } 50% { background-color: #333; } }
+/* 底部控制区域 */
+.footer-controls { position: absolute; bottom: 25px; left: 50px; right: 50px; display: flex; justify-content: flex-end; align-items: center; }
+.input-area { display: flex; align-items: center; width: 100%; padding: 12px; background-color: #f0f0f0; border-radius: 8px; }
+.fixed-input { flex-grow: 1; padding: 12px 15px; background-color: #fff; border: 1px solid #ccc; border-radius: 5px; color: #333; text-align: left; font-size: 1.1em; }
+.send-button { padding: 12px 25px; margin-left: 12px; border: 1px solid #ccc; background-color: #fff; border-radius: 5px; cursor: pointer; font-weight: bold; font-size: 1em; }
+.next-topic-button { padding: 14px 35px; font-size: 1.1em; font-weight: bold; color: #fff; background-color: #007bff; border: none; border-radius: 5px; cursor: pointer; transition: background-color 0.3s ease; flex-shrink: 0; }
+.next-topic-button:hover { background-color: #0056b3; }
+.next-topic-button:disabled { background-color: #cccccc; cursor: not-allowed; }

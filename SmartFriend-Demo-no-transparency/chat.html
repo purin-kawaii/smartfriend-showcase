@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartFriend 体验</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container chat-page">
+        <div class="logo">
+            <img src="smartfriend.png" alt="SmartFriend Logo">
+        </div>
+
+        <!-- 主内容区现在只包含聊天区域 -->
+        <div class="main-content">
+            <div class="chat-area">
+                <!-- 交互内容将由JavaScript动态添加 -->
+            </div>
+        </div>
+
+        <div class="footer-controls">
+            <div class="input-area" id="inputArea">
+                <div id="fixedInput" class="fixed-input"></div>
+                <button id="sendButton" class="send-button">发送</button>
+            </div>
+    
+            <button id="nextConvoButton" class="next-topic-button" style="display: none;">下一段对话</button>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
